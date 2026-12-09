@@ -1,0 +1,119 @@
+body {
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   background-color: #1a1a1a;
+   color: #e6e6e6;
+   margin: 0;
+   text-align: center;
+}
+
+.page {
+   margin: 40px auto;
+   padding: 20px;
+   max-width: 960px;
+   text-align: center;
+}
+
+.top {
+   background-color: #262626;
+   border: 1px solid #3d3d3d;
+   padding: 30px;
+   margin-bottom: 25px;
+}
+
+h1 {
+   margin-top: 0;
+   color: #f8f8f8;
+}
+
+.actions {
+   margin-top: 20px;
+}
+
+.actions form {
+   display: inline;
+}
+
+.button {
+   display: inline-block;
+   background-color: #006494;
+   color: #fff;
+   text-decoration: none;
+   padding: 10px 16px;
+   margin-right: 10px;
+   border: 1px solid #00537a;
+   cursor: pointer;
+}
+
+.button:hover {
+   background-color: #004f73;
+}
+
+.panel {
+   background-color: transparent;
+   border: none;
+   padding: 0;
+}
+
+ul {
+   margin: 0;
+   padding: 0;
+   list-style: none;
+}
+
+li {
+   display: block;
+   margin-bottom: 6px;
+}
+
+.container {
+   max-width: 960px;
+   margin: 30px auto;
+   color: #e6e6e6;
+   text-align: left;
+}
+
+h1 {
+   color: #f8f8f8;
+}
+
+table {
+   width: 100%;
+   border-collapse: collapse;
+   margin-top: 20px;
+}
+
+caption {
+   font-weight: bold;
+   margin-bottom: 10px;
+   font-size: 18px;
+   color: #f8f8f8;
+}
+
+th,
+td {
+   padding: 10px;
+   border: 1px solid #3d3d3d;
+}
+
+th {
+   background-color: #006494;
+   color: #fff;
+   text-align: left;
+}
+
+tr:nth-child(even) {
+   background-color: #1f1f1f;
+}
+
+tr:hover {
+   background-color: #333;
+}
+
+a {
+   color: #66b3ff;
+   text-decoration: none;
+}
+
+a:hover {
+   text-decoration: underline;
+}
